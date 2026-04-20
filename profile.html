@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Scholarly Profile - Alexandria</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@400;500;600&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "background": "#faf9fa",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#bfab49",
+                        "on-tertiary-fixed-variant": "#524600",
+                        "on-primary-fixed-variant": "#00419d",
+                        "outline": "#737784",
+                        "inverse-surface": "#303031",
+                        "inverse-on-surface": "#f2f0f1",
+                        "surface-tint": "#2259bf",
+                        "on-primary-fixed": "#001946",
+                        "surface-container-low": "#f5f3f4",
+                        "secondary": "#5a5f63",
+                        "surface-dim": "#dbdadb",
+                        "surface": "#faf9fa",
+                        "on-tertiary-container": "#4a3f00",
+                        "on-background": "#1b1c1d",
+                        "primary-container": "#3366cc",
+                        "on-surface": "#1b1c1d",
+                        "on-secondary-fixed-variant": "#42474b",
+                        "surface-variant": "#e3e2e3",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#f9e37a",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed": "#dfe3e8",
+                        "inverse-primary": "#b1c5ff",
+                        "primary": "#094cb2",
+                        "outline-variant": "#c3c6d5",
+                        "tertiary": "#6d5e00",
+                        "surface-bright": "#faf9fa",
+                        "surface-container-high": "#e9e8e9",
+                        "on-tertiary-fixed": "#211b00",
+                        "secondary-container": "#dfe3e8",
+                        "surface-container": "#efedee",
+                        "on-surface-variant": "#434653",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-secondary-fixed": "#171c20",
+                        "on-primary-container": "#e7ebff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#dcc661",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#c2c7cc",
+                        "on-secondary-container": "#606569",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#d9e2ff",
+                        "surface-container-highest": "#e3e2e3",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": ["Noto Serif", "serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Public Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-headline { font-family: 'Noto Serif', serif; }
+        .font-label { font-family: 'Public Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased flex min-h-screen">
+<!-- SideNavBar -->
+<nav class="hidden md:flex flex-col h-screen w-64 border-r border-slate-200/10 bg-slate-50 dark:bg-slate-950 p-4 space-y-2 sticky top-0">
+<div class="flex items-center gap-3 mb-8 px-2">
+<div class="h-10 w-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-headline italic font-bold">A</div>
+<div>
+<h1 class="font-serif text-xl font-bold text-blue-800 dark:text-blue-300">Alexandria</h1>
+<p class="font-sans text-xs text-slate-500 dark:text-slate-400">The Digital Curator</p>
+</div>
+</div>
+<button class="w-full py-2 px-4 mb-6 rounded-lg bg-gradient-to-r from-primary to-primary-container text-on-primary font-body text-sm font-medium flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">add</span>
+            New Search
+        </button>
+<div class="flex flex-col gap-1">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">auto_awesome</span>
+                Opportunity Feed
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+                Saved Research
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 font-sans text-sm tracking-tight hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">description</span>
+                My Applications
+            </a>
+<a class="flex items-center gap-3 px-3 py-2 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 font-bold rounded-lg font-sans text-sm tracking-tight transform scale-[0.98] transition-transform" href="#">
+<span class="material-symbols-outlined text-[20px]">school</span>
+                Scholarly Profile
+            </a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-1 flex flex-col min-h-screen">
+<!-- TopNavBar (Mobile/Tablet) -->
+<header class="md:hidden flex justify-between items-center w-full px-6 py-4 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md sticky top-0 z-40 bg-slate-100 dark:bg-slate-900">
+<span class="font-serif text-2xl italic font-bold text-blue-800 dark:text-blue-300">Alexandria</span>
+<div class="flex gap-4 items-center">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">notifications</span>
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">history_edu</span>
+</div>
+</header>
+<div class="flex-1 p-6 md:p-12 max-w-7xl mx-auto w-full space-y-12">
+<!-- Profile Header -->
+<section class="flex flex-col md:flex-row gap-8 items-start md:items-center">
+<div class="h-32 w-32 rounded-full overflow-hidden bg-surface-container-high border-4 border-surface-container-lowest shadow-sm">
+<img alt="Student avatar" class="w-full h-full object-cover" data-alt="Portrait of a young scholar with glasses looking thoughtfully in a sunlit library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhW-HfOhyjC-Hdktv8AgEoqXW-LngvvDFtj2WdXu7Wt5O2n8rxcabtRvcvt1trjhwCaQBRX6vQb9ITfmjMeU3WOsYbHFnJ-aXh3AWHhGNm4XvbStUsgP5DRU3f3FGv_Il8ksvcAtA3ZZiNK7gq1Ktstm_2cyxFKyzUDfpu6_UiDJ1XI5d0s-4UHMaqtLQMkizepSitcLThkT1P5LjNswBVq9-d4m4_L7RPrq1PoMJ37PTq5yKnkcRr5gTrjae-EcqjYu91oNjkApcs"/>
+</div>
+<div class="flex-1">
+<h1 class="font-headline text-4xl text-on-surface mb-2">Eleanor Vance</h1>
+<p class="font-body text-on-surface-variant text-lg">M.Sc. Candidate, Cognitive Science &amp; AI Ethics</p>
+<div class="flex gap-4 mt-4">
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant text-sm font-label rounded-full">Stanford University</span>
+<span class="px-3 py-1 bg-surface-container text-on-surface-variant text-sm font-label rounded-full">Class of 2025</span>
+</div>
+</div>
+<button class="px-6 py-2 bg-surface-container-high text-primary font-body text-sm font-medium rounded-lg hover:bg-surface-variant transition-colors">
+                    Edit Profile
+                </button>
+</section>
+<!-- Bento Grid Dashboard -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Academic Portfolio (Spans 2 cols) -->
+<section class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-6 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-lowest to-surface-container-low opacity-50 z-0 pointer-events-none"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-headline text-2xl text-on-surface">Academic Portfolio</h2>
+<button class="text-primary text-sm font-body hover:underline">View Full Archive</button>
+</div>
+<div class="space-y-4">
+<article class="p-4 bg-surface-container rounded-lg border border-outline-variant/15 hover:bg-surface-container-high transition-colors cursor-pointer flex gap-4 items-start">
+<div class="p-2 bg-primary-container/20 text-primary rounded-md mt-1">
+<span class="material-symbols-outlined text-[20px]">article</span>
+</div>
+<div>
+<h3 class="font-headline text-lg text-on-surface">Algorithmic Bias in Early Childhood Education Systems</h3>
+<p class="font-body text-sm text-on-surface-variant mt-1 line-clamp-2">An analysis of demographic skew in adaptive learning platforms used in K-12 environments.</p>
+<div class="flex gap-3 mt-3">
+<span class="text-xs font-label text-tertiary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> Published Oct 2023</span>
+<span class="text-xs font-label text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">group</span> Peer Reviewed</span>
+</div>
+</div>
+</article>
+<article class="p-4 bg-surface-container rounded-lg border border-outline-variant/15 hover:bg-surface-container-high transition-colors cursor-pointer flex gap-4 items-start">
+<div class="p-2 bg-primary-container/20 text-primary rounded-md mt-1">
+<span class="material-symbols-outlined text-[20px]">psychology</span>
+</div>
+<div>
+<h3 class="font-headline text-lg text-on-surface">Neural Correlates of Empathy in LLM Interactions</h3>
+<p class="font-body text-sm text-on-surface-variant mt-1 line-clamp-2">Thesis abstract: Investigating human emotional attachment to conversational agents using fMRI data.</p>
+<div class="flex gap-3 mt-3">
+<span class="text-xs font-label text-tertiary flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">sync</span> In Progress</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Application Status Tracker -->
+<section class="bg-surface-container-lowest rounded-xl p-8 flex flex-col gap-6">
+<h2 class="font-headline text-2xl text-on-surface">Active Applications</h2>
+<div class="space-y-6 flex-1">
+<!-- Status Item 1 -->
+<div class="relative pl-6 border-l-2 border-primary-container">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-primary border-4 border-surface-container-lowest"></div>
+<h3 class="font-headline text-md text-on-surface leading-tight">Rhodes Scholarship</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Oxford University</p>
+<div class="mt-2 inline-flex items-center gap-1 px-2 py-1 bg-tertiary-container/30 text-tertiary rounded text-xs font-label">
+<span class="material-symbols-outlined text-[14px]">hourglass_empty</span> Under Review
+                            </div>
+</div>
+<!-- Status Item 2 -->
+<div class="relative pl-6 border-l-2 border-surface-variant">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-surface-variant border-4 border-surface-container-lowest"></div>
+<h3 class="font-headline text-md text-on-surface leading-tight">NSF Graduate Research Fellowship</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Cognitive Science Panel</p>
+<div class="mt-2 inline-flex items-center gap-1 px-2 py-1 bg-surface-container text-secondary rounded text-xs font-label">
+<span class="material-symbols-outlined text-[14px]">edit_document</span> Draft in Progress
+                            </div>
+</div>
+<!-- Status Item 3 -->
+<div class="relative pl-6">
+<div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-surface-variant border-4 border-surface-container-lowest"></div>
+<h3 class="font-headline text-md text-on-surface leading-tight">DeepMind Ethics Grant</h3>
+<p class="font-body text-xs text-on-surface-variant mt-1">Research Proposal</p>
+<div class="mt-2 inline-flex items-center gap-1 px-2 py-1 bg-surface-container text-secondary rounded text-xs font-label">
+<span class="material-symbols-outlined text-[14px]">pending_actions</span> Awaiting Documents
+                            </div>
+</div>
+</div>
+<button class="w-full py-3 mt-auto text-primary font-body text-sm font-medium hover:bg-surface-container rounded-lg transition-colors">
+                        View All Opportunities
+                    </button>
+</section>
+<!-- AI Career Path Suggestions (Full Width below) -->
+<section class="md:col-span-3 bg-gradient-to-r from-surface-container-lowest to-surface-container p-8 rounded-xl relative overflow-hidden">
+<div class="flex justify-between items-end mb-8 relative z-10">
+<div class="max-w-2xl">
+<h2 class="font-headline text-2xl text-on-surface flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+                                Curated Trajectories
+                            </h2>
+<p class="font-body text-sm text-on-surface-variant">Based on your portfolio and recent scholarship trends, our AI suggests these potential pathways.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+<!-- Path Card 1 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-6 rounded-lg border border-outline-variant/20 hover:-translate-y-1 transition-transform shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+<h3 class="font-headline text-lg text-primary mb-2">AI Policy Advisor</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4">Leverage your ethics background to guide governmental tech regulation.</p>
+<div class="space-y-2">
+<div class="text-xs font-label flex justify-between items-center text-secondary">
+<span>Match Score</span>
+<span class="text-tertiary font-bold">94%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[94%]"></div>
+</div>
+</div>
+</div>
+<!-- Path Card 2 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-6 rounded-lg border border-outline-variant/20 hover:-translate-y-1 transition-transform shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+<h3 class="font-headline text-lg text-primary mb-2">Computational Ethicist</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4">Research role within major tech labs focusing on aligning LLMs with human values.</p>
+<div class="space-y-2">
+<div class="text-xs font-label flex justify-between items-center text-secondary">
+<span>Match Score</span>
+<span class="text-tertiary font-bold">88%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[88%]"></div>
+</div>
+</div>
+</div>
+<!-- Path Card 3 -->
+<div class="bg-surface-container-lowest/80 backdrop-blur-sm p-6 rounded-lg border border-outline-variant/20 hover:-translate-y-1 transition-transform shadow-[0_4px_24px_rgba(0,0,0,0.02)]">
+<h3 class="font-headline text-lg text-primary mb-2">EdTech Product Lead</h3>
+<p class="font-body text-sm text-on-surface-variant mb-4">Apply your research on early childhood systems to build bias-free adaptive platforms.</p>
+<div class="space-y-2">
+<div class="text-xs font-label flex justify-between items-center text-secondary">
+<span>Match Score</span>
+<span class="text-tertiary font-bold">82%</span>
+</div>
+<div class="w-full bg-surface-variant h-1 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[82%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full flex flex-col md:flex-row justify-between items-center gap-6 p-12 bg-slate-100 dark:bg-slate-900 mt-auto border-t border-surface-variant/50">
+<p class="font-sans text-xs text-slate-500 dark:text-slate-400">© 2024 Alexandria AI. Archival data &amp; scholarly opportunities curated daily.</p>
+<div class="flex gap-6">
+<a class="font-sans text-xs text-slate-500 dark:text-slate-400 no-underline hover:text-blue-800 dark:hover:text-blue-300" href="#">Archives</a>
+<a class="font-sans text-xs text-slate-500 dark:text-slate-400 no-underline hover:text-blue-800 dark:hover:text-blue-300" href="#">Privacy Policy</a>
+<a class="font-sans text-xs text-slate-500 dark:text-slate-400 no-underline hover:text-blue-800 dark:hover:text-blue-300" href="#">Methodology</a>
+<a class="font-sans text-xs text-slate-500 dark:text-slate-400 no-underline hover:text-blue-800 dark:hover:text-blue-300" href="#">Support</a>
+</div>
+</footer>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-slate-950/90 backdrop-blur-lg border-t border-slate-200/10 shadow-2xl rounded-t-2xl">
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 py-1 rounded-xl w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">explore</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 py-1 rounded-xl w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">bookmark</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 py-1 rounded-xl w-16" href="#">
+<span class="material-symbols-outlined text-[24px]">edit_note</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Apply</span>
+</a>
+<a class="flex flex-col items-center justify-center text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-4 py-1 active:bg-slate-100 dark:active:bg-slate-800 scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

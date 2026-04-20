@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Opportunity Feed - Alexandria</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Public+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ba1a1a",
+                      "background": "#faf9fa",
+                      "on-primary": "#ffffff",
+                      "tertiary-container": "#bfab49",
+                      "on-tertiary-fixed-variant": "#524600",
+                      "on-primary-fixed-variant": "#00419d",
+                      "outline": "#737784",
+                      "inverse-surface": "#303031",
+                      "inverse-on-surface": "#f2f0f1",
+                      "surface-tint": "#2259bf",
+                      "on-primary-fixed": "#001946",
+                      "surface-container-low": "#f5f3f4",
+                      "secondary": "#5a5f63",
+                      "surface-dim": "#dbdadb",
+                      "surface": "#faf9fa",
+                      "on-tertiary-container": "#4a3f00",
+                      "on-background": "#1b1c1d",
+                      "primary-container": "#3366cc",
+                      "on-surface": "#1b1c1d",
+                      "on-secondary-fixed-variant": "#42474b",
+                      "surface-variant": "#e3e2e3",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed": "#f9e37a",
+                      "on-tertiary": "#ffffff",
+                      "secondary-fixed": "#dfe3e8",
+                      "inverse-primary": "#b1c5ff",
+                      "primary": "#094cb2",
+                      "outline-variant": "#c3c6d5",
+                      "tertiary": "#6d5e00",
+                      "surface-bright": "#faf9fa",
+                      "surface-container-high": "#e9e8e9",
+                      "on-tertiary-fixed": "#211b00",
+                      "secondary-container": "#dfe3e8",
+                      "surface-container": "#efedee",
+                      "on-surface-variant": "#434653",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "on-secondary-fixed": "#171c20",
+                      "on-primary-container": "#e7ebff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#dcc661",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#c2c7cc",
+                      "on-secondary-container": "#606569",
+                      "on-error-container": "#93000a",
+                      "primary-fixed": "#d9e2ff",
+                      "surface-container-highest": "#e3e2e3",
+                      "on-secondary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {},
+              "fontFamily": {
+                      "headline": [
+                              "Noto Serif"
+                      ],
+                      "body": [
+                              "Inter"
+                      ],
+                      "label": [
+                              "Public Sans"
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-serif { font-family: 'Noto Serif', serif; }
+        .font-sans, .label { font-family: 'Public Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col md:flex-row">
+<!-- SideNavBar (Web) -->
+<nav class="hidden md:flex flex-col h-screen w-64 border-r border-slate-200/10 bg-slate-50 dark:bg-slate-950 p-4 space-y-2 shrink-0 sticky top-0 z-40">
+<div class="mb-8 px-4 flex items-center gap-3">
+<img alt="User profile" class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Headshot of a thoughtful academic in a softly lit library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJcLV9UQuTzhHOXWjPHZs5-wF8g8rn33kGQyfmUWyUXsNb3xARzhHP2nzp4v7zt-HQq5C99DPlt6l7nTnHyJaRNLrptsGQRqeTeqyNn9PFu5hHDK-9FCZ5t-PaOxKSJPTMvFjYoYGT0tezbORQM5Cui7Amwl2yDinsPwEtF70AbZYmHOoZcXQ1ZNRGK-Bih_JJ6si3ENL0Bt2ohR1dryjrxhWYylexozxjyWNC-XySArUQhy4pWuI4uiUpO8mVT5z3JivSwliHJdgc"/>
+<div>
+<h1 class="font-serif text-xl font-bold text-blue-800 dark:text-blue-300">Alexandria</h1>
+<p class="font-sans text-sm tracking-tight text-slate-500">The Digital Curator</p>
+</div>
+</div>
+<button class="w-full mb-6 bg-gradient-to-r from-primary to-primary-container text-on-primary py-3 rounded-lg font-label font-medium text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">add</span>
+            New Search
+        </button>
+<ul class="space-y-1 flex-1">
+<li>
+<a class="flex items-center gap-3 px-4 py-3 bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-300 font-bold rounded-lg scale-98 transition-all" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label text-sm">Opportunity Feed</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark</span>
+<span class="font-label text-sm">Saved Research</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">description</span>
+<span class="font-label text-sm">My Applications</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-600 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-800/50 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">school</span>
+<span class="font-label text-sm">Scholarly Profile</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- TopNavBar (Web) / Mobile Header -->
+<div class="flex-1 flex flex-col min-w-0">
+<header class="flex justify-between items-center w-full px-4 md:px-8 py-4 max-w-screen-2xl mx-auto bg-white/80 dark:bg-slate-950/80 backdrop-blur-md sticky top-0 z-30">
+<div class="md:hidden flex items-center gap-2">
+<h1 class="font-serif text-2xl italic font-bold text-blue-800 dark:text-blue-300">Alexandria</h1>
+</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-blue-700 dark:text-blue-400 border-b-2 border-blue-700 dark:border-blue-400 pb-1 font-serif opacity-80 scale-95 transition-all" href="#">Curations</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-serif" href="#">Library</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-300 transition-colors font-serif" href="#">Scholarships</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-slate-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+<button class="text-slate-500 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">history_edu</span>
+</button>
+<img alt="Student avatar" class="w-8 h-8 rounded-full md:hidden" data-alt="Headshot of a thoughtful academic in a softly lit library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN4jCPzOkkX7NgA6eA7fdx3VWBVLBe2yIWigUXMhXloFiaucDALGqv2s0ng1fFTkStKOQFxqmI_Hhk-SmyB6a1VlCZ0GZIaxdFHvAUoYybeNQbl-KCXhEMQOQ6Kqn68CmLYu8A3jpPHxaMO3qn1c2j6XjifKaMKlg50Fv6-T84jGH5czeO5Fx70TkYkNfB8HXxxlb1gy6K6zOB9fdF34dVgMEp77NxTh6_Xb82-yemqHMz70SHI1pp5Tgg7vLr6-xwiIcUErWDqpEN"/>
+</div>
+</header>
+<main class="flex-1 px-4 md:px-12 py-8 max-w-screen-2xl mx-auto w-full pb-24 md:pb-8">
+<!-- Header & Filters -->
+<div class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold text-on-background mb-3 leading-tight tracking-tight text-primary-fixed-dim dark:text-primary">Curated Opportunities</h2>
+<p class="font-body text-on-surface-variant max-w-2xl text-lg leading-relaxed">Discover funding and research positions tailored to your academic profile. AI curation updated daily.</p>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="px-4 py-2 bg-surface-container-lowest text-on-surface border border-outline-variant/30 rounded-full font-label text-sm flex items-center gap-2 hover:border-primary transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">tune</span>
+                        Match Score: 90%+
+                    </button>
+<button class="px-4 py-2 bg-surface-container-lowest text-on-surface border border-outline-variant/30 rounded-full font-label text-sm flex items-center gap-2 hover:border-primary transition-colors shadow-sm">
+                        Research Field
+                        <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<button class="px-4 py-2 bg-surface-container-lowest text-on-surface border border-outline-variant/30 rounded-full font-label text-sm flex items-center gap-2 hover:border-primary transition-colors shadow-sm">
+                        Funding Type
+                        <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Bento Grid Feed -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Highlight Card (Span 8) -->
+<article class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 flex flex-col justify-between border border-outline-variant/15 hover:shadow-lg transition-shadow relative overflow-hidden group min-h-[400px]">
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-lowest to-surface-container-low opacity-50 z-0"></div>
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-6">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-tertiary-container/20 text-tertiary rounded-full font-label text-xs font-semibold tracking-wide">
+<span class="material-symbols-outlined text-[14px]">stars</span>
+                                98% Match
+                            </span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark</span>
+</button>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4 group-hover:text-primary transition-colors leading-snug">The Rhodes Scholarship 2025: Oxford Doctoral Funding</h3>
+<p class="font-body text-on-surface-variant mb-6 text-base leading-relaxed max-w-3xl">Full financial support to pursue a degree at the University of Oxford. This curation specifically aligns with your ongoing research in computational linguistics and historical archives.</p>
+<div class="flex gap-4 flex-wrap mt-auto">
+<div class="flex items-center gap-2 text-sm text-secondary">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-label">Oxford, UK</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-secondary">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+<span class="font-label">Fully Funded</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-secondary">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="font-label">Deadline: Oct 15</span>
+</div>
+</div>
+</div>
+<div class="relative z-10 mt-8 pt-6 border-t border-outline-variant/15 flex justify-between items-center">
+<span class="font-label text-sm text-on-surface font-medium">University of Oxford</span>
+<button class="font-label text-primary font-medium hover:underline flex items-center gap-1 text-sm">
+                            View Details <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Standard Card (Span 4) -->
+<article class="md:col-span-4 bg-surface-container-low rounded-xl p-6 flex flex-col justify-between border border-outline-variant/15 hover:shadow-lg transition-shadow group">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center px-2.5 py-0.5 bg-primary-container/20 text-primary rounded-full font-label text-xs font-semibold">
+                                Fellowship
+                            </span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark_add</span>
+</button>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 group-hover:text-primary transition-colors">NSF Graduate Research Fellowship Program (GRFP)</h3>
+<p class="font-body text-on-surface-variant text-sm line-clamp-3 mb-4">Five-year fellowship providing three years of financial support inclusive of an annual stipend of $37,000 for outstanding graduate students.</p>
+</div>
+<div>
+<div class="flex flex-col gap-2 mb-6">
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+<span class="font-label">National Science Foundation</span>
+</div>
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">timer</span>
+<span class="font-label">Closes in 12 days</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-highest text-primary py-2.5 rounded-lg font-label text-sm font-medium hover:bg-surface-variant transition-colors">
+                            Review Match Criteria
+                        </button>
+</div>
+</article>
+<!-- Standard Card (Span 4) -->
+<article class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 flex flex-col justify-between border border-outline-variant/15 hover:shadow-lg transition-shadow group">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center px-2.5 py-0.5 bg-surface-variant text-on-surface-variant rounded-full font-label text-xs font-semibold">
+                                Postdoc
+                            </span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark_add</span>
+</button>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 group-hover:text-primary transition-colors">Mellon Foundation Postdoctoral Fellowship in Humanities</h3>
+<p class="font-body text-on-surface-variant text-sm line-clamp-3 mb-4">Supporting emerging scholars whose work centers on the intersection of digital archives and historical narratives.</p>
+</div>
+<div>
+<div class="flex flex-col gap-2 mb-6">
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">domain</span>
+<span class="font-label">Stanford University</span>
+</div>
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">payments</span>
+<span class="font-label">$75,000 / year</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-highest text-primary py-2.5 rounded-lg font-label text-sm font-medium hover:bg-surface-variant transition-colors">
+                            Review Match Criteria
+                        </button>
+</div>
+</article>
+<!-- Standard Card (Span 4) -->
+<article class="md:col-span-4 bg-surface-container-lowest rounded-xl p-6 flex flex-col justify-between border border-outline-variant/15 hover:shadow-lg transition-shadow group">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="inline-flex items-center px-2.5 py-0.5 bg-surface-variant text-on-surface-variant rounded-full font-label text-xs font-semibold">
+                                Grant
+                            </span>
+<button class="text-outline hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark_add</span>
+</button>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 group-hover:text-primary transition-colors">Digital Humanities Advancement Grants</h3>
+<p class="font-body text-on-surface-variant text-sm line-clamp-3 mb-4">Funding to support the implementation of innovative digital humanities projects that have successfully completed a start-up phase.</p>
+</div>
+<div>
+<div class="flex flex-col gap-2 mb-6">
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">account_balance</span>
+<span class="font-label">NEH</span>
+</div>
+<div class="flex items-center gap-2 text-xs text-secondary">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+<span class="font-label">Rolling Deadline</span>
+</div>
+</div>
+<button class="w-full bg-surface-container-highest text-primary py-2.5 rounded-lg font-label text-sm font-medium hover:bg-surface-variant transition-colors">
+                            Review Match Criteria
+                        </button>
+</div>
+</article>
+<!-- Image Focus Card (Span 4) -->
+<article class="md:col-span-4 rounded-xl overflow-hidden group border border-outline-variant/15 relative h-80 flex flex-col justify-end">
+<img alt="Study abroad" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-105 transition-transform duration-700" data-alt="Vintage globe on a wooden desk with soft dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjMKNnCNAYKMzVJZEElv8B1cM71BhW_5Qk2NDyzhQcLDClLFaoF6MgPR3inD3RIs9W_XeHXHJbjnk0Qb2VG6JSY1UD9pe7vPNh1ROGzHzzpi5ou1CEsSjjfZ3QckV_wGoEV2lFbzSPWXVAkm-gXBUSEOMc8ea-Z0FrWMvffrB7iysYiP8bHHP6NDYx1VErbj9IwMDDw9EN22QZ1lCVtGhFp3MDZYZKGhfCfSDnmolVEKJmZJbwb5_QXt1HsFl9ubmewCm5l4KF7f9u"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent z-10"></div>
+<div class="relative z-20 p-6 text-inverse-on-surface">
+<span class="inline-flex items-center px-2.5 py-0.5 bg-inverse-primary/20 text-inverse-primary rounded-full font-label text-xs font-semibold mb-3 backdrop-blur-sm">
+                            Study Abroad
+                        </span>
+<h3 class="font-headline text-xl font-bold mb-2 text-white">Fulbright U.S. Student Program</h3>
+<p class="font-body text-sm line-clamp-2 text-white/80 mb-4">Expanding perspectives through academic and professional advancement globally.</p>
+<button class="font-label text-inverse-primary font-medium hover:text-white flex items-center gap-1 text-sm transition-colors">
+                            Explore Locations <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full flex flex-col md:flex-row justify-between items-center gap-6 full-width p-12 bg-slate-100 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 mt-auto">
+<p class="font-serif italic font-medium text-blue-700 dark:text-blue-400">© 2024 Alexandria AI. Archival data &amp; scholarly opportunities curated daily.</p>
+<nav class="flex gap-6 font-sans text-xs text-slate-500 dark:text-slate-400">
+<a class="no-underline hover:text-blue-800 dark:hover:text-blue-300 transition-colors" href="#">Archives</a>
+<a class="no-underline hover:text-blue-800 dark:hover:text-blue-300 transition-colors" href="#">Privacy Policy</a>
+<a class="no-underline hover:text-blue-800 dark:hover:text-blue-300 transition-colors" href="#">Methodology</a>
+<a class="no-underline hover:text-blue-800 dark:hover:text-blue-300 transition-colors" href="#">Support</a>
+</nav>
+</footer>
+</div>
+<!-- BottomNavBar (Mobile) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 pb-safe bg-white/90 dark:bg-slate-950/90 backdrop-blur-lg rounded-t-2xl border-t border-slate-200/10 shadow-2xl">
+<a class="flex flex-col items-center justify-center text-blue-700 dark:text-blue-400 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-4 py-1 scale-110 transition-transform active:bg-slate-100 dark:active:bg-slate-800" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 rounded-xl px-4 py-1 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">bookmark</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Saved</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 rounded-xl px-4 py-1 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">edit_note</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Apply</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 active:bg-slate-100 dark:active:bg-slate-800 rounded-xl px-4 py-1 transition-colors" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-sans text-[10px] uppercase tracking-widest mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
